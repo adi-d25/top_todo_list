@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo app</title>
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- NAVIGATION SECTION -->
+        <div class="nav-section">
+            <h1>A Todo app</h1>
+
+            <!-- Sorting Options -->
+            <div class="sort-section">
+                <p class="nav-section-title">Sort</p>
+                <ul class="nav-section-sorting">
+                    <li class="nav-section-item">All</li>
+                    <li class="nav-section-item">Today</li>
+                    <li class="nav-section-item">This Week</li>
+                    <li class="nav-section-item">Priority</li>
+                </ul>
+            </div>
+
+            <!-- Projects List -->
+            <div class="projects-section">
+                <p class="nav-section-title">Projects</p>
+                <ul class="projects-list">
+                    <li class="nav-section-item" id="default">Default</li>
+                </ul>
+            </div>
+
+            <!-- Add New Project Button -->
+            <div class="add-projects">
+                <button class="show-dialog-btn-style" id="show-dialog-project">+ Add Project</button>
+            </div>
+
+            <!-- Project Creation Dialog -->
+            <dialog id="project-dialog">
+                <h1>Project Name</h1>
+                <div class="task-item">
+                    <div class="class-item">
+                        <label for="project-name">Project Name</label>
+                        <input type="text" id="project-name">
+                    </div>
+                    <div class="class-item">
+                        <button id="close-dialog-btn">Close</button>
+                        <button id="add-project">Add</button>
+                    </div>
+                </div>
+            </dialog>
+        </div>
+
+        <!-- MAIN CONTENT SECTION -->
+        <div class="content-section">
+
+            <!-- Dynamic Main Content Area -->
+            <div class="main-content">
+                <div class="heading-content">
+                    <p class="section-title">Tasks</p>
+                    <!-- Button to Open Task Dialog -->
+                    <button class="show-dialog-btn-style" id="show-dialog">+ Add Task</button>
+                </div>
+
+                <!-- Tasks Display Area -->
+                <div class="display-tasks">
+                    <!-- Individual task items will be inserted here dynamically -->
+                    <!-- Example task structure (commented out):
+                    <div class="single-task-display">
+                        <div class="first-line">
+                            <p class="task-name-display">Task name</p>
+                            <input type="checkbox" id="complete-task">
+                        </div>
+                        <div class="second-line">
+                            <div class="task-actions1">
+                                <p class="second-line-item" id="task-date-display">02-01-2026</p>
+                            </div>
+                            <div class="task-actions2">
+                                <p class="second-line-item" id="project-one">project</p>
+                                <button>E</button>
+                                <button>D</button>
+                            </div>
+                        </div>
+                    </div>
+                    -->
+                </div>
+
+                <!-- Task Creation Dialog -->
+                <dialog id="task-dialog">
+                    <h3>Add Task</h3>
+                    <div class="tasks-dialog-items">
+                        <div class="task-item">
+                            <label for="task-name">Task Title</label>
+                            <input type="text" id="task-name">
+                        </div>
+                        <div class="task-item">
+                            <label for="task-description">Description</label>
+                            <textarea id="task-description" rows="3" cols="22"></textarea>
+                        </div>
+                        <div class="task-item">
+                            <label for="due-date">Due Date</label>
+                            <input type="date" id="due-date">
+                        </div>
+                        <div class="task-item">
+                            <label for="task-priority">Add Priority</label>
+                            <select id="task-priority">
+                                <option value="low" selected>Low</option>
+                                <option value="medium">Medium</option>
+                                <option value="high">High</option>
+                            </select>
+                        </div>
+                        <div class="task-item">
+                            <label for="project-list">Project</label>
+                            <select id="project-list">
+                                <option value="default" selected>Default</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button id="close-task-btn">Close</button>
+                    <button id="add-task">Add</button>
+                </dialog>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
